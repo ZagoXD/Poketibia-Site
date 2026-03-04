@@ -1,0 +1,1 @@
+{"God":[{"group_id":"6","name":"Gugu","online":"0"}]}
